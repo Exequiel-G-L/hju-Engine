@@ -1,0 +1,791 @@
+{
+  "version": 1,
+  "entities": [
+    {
+      "id": 0,
+      "components": {
+        "MeshRendererAsset": {
+          "material": {
+            "color": [
+              0.45,
+              0.47,
+              0.52,
+              1.0
+            ],
+            "shininess": 8.0,
+            "specular": 0.05
+          },
+          "mesh": {
+            "Plane": {
+              "depth": 24.0,
+              "width": 24.0
+            }
+          }
+        },
+        "Name": "Suelo",
+        "Transform": {
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "id": 1,
+      "components": {
+        "Name": "SueloFisico",
+        "Transform": {
+          "position": [
+            0.0,
+            -0.5,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "BoxCollider": {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "size": [
+            24.0,
+            1.0,
+            24.0
+          ],
+          "is_trigger": false,
+          "bounciness": 0.3,
+          "friction": 0.7
+        }
+      }
+    },
+    {
+      "id": 2,
+      "components": {
+        "MeshRendererAsset": {
+          "material": {
+            "color": [
+              0.9,
+              0.3,
+              0.25,
+              1.0
+            ],
+            "shininess": 32.0,
+            "specular": 0.3
+          },
+          "mesh": {
+            "Cube": {
+              "side": 1.0
+            }
+          }
+        },
+        "Name": "Caja",
+        "Rigidbody": {
+          "mass": 1.0,
+          "use_gravity": true,
+          "is_kinematic": false
+        },
+        "Transform": {
+          "position": [
+            -1.05,
+            0.5,
+            -2.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "BoxCollider": {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "size": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "is_trigger": false,
+          "bounciness": 0.3,
+          "friction": 0.7
+        }
+      }
+    },
+    {
+      "id": 3,
+      "components": {
+        "MeshRendererAsset": {
+          "material": {
+            "color": [
+              0.65,
+              0.3,
+              0.25,
+              1.0
+            ],
+            "shininess": 32.0,
+            "specular": 0.3
+          },
+          "mesh": {
+            "Cube": {
+              "side": 1.0
+            }
+          }
+        },
+        "Name": "Caja",
+        "Rigidbody": {
+          "mass": 1.0,
+          "use_gravity": true,
+          "is_kinematic": false
+        },
+        "Transform": {
+          "position": [
+            0.0,
+            0.5,
+            -2.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "BoxCollider": {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "size": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "is_trigger": false,
+          "bounciness": 0.3,
+          "friction": 0.7
+        }
+      }
+    },
+    {
+      "id": 4,
+      "components": {
+        "MeshRendererAsset": {
+          "material": {
+            "color": [
+              0.39999998,
+              0.3,
+              0.25,
+              1.0
+            ],
+            "shininess": 32.0,
+            "specular": 0.3
+          },
+          "mesh": {
+            "Cube": {
+              "side": 1.0
+            }
+          }
+        },
+        "Name": "Caja",
+        "Rigidbody": {
+          "mass": 1.0,
+          "use_gravity": true,
+          "is_kinematic": false
+        },
+        "Transform": {
+          "position": [
+            1.05,
+            0.5,
+            -2.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "BoxCollider": {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "size": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "is_trigger": false,
+          "bounciness": 0.3,
+          "friction": 0.7
+        }
+      }
+    },
+    {
+      "id": 5,
+      "components": {
+        "MeshRendererAsset": {
+          "material": {
+            "color": [
+              0.9,
+              0.5,
+              0.25,
+              1.0
+            ],
+            "shininess": 32.0,
+            "specular": 0.3
+          },
+          "mesh": {
+            "Cube": {
+              "side": 1.0
+            }
+          }
+        },
+        "Name": "Caja",
+        "Rigidbody": {
+          "mass": 1.0,
+          "use_gravity": true,
+          "is_kinematic": false
+        },
+        "Transform": {
+          "position": [
+            -1.05,
+            1.52,
+            -2.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "BoxCollider": {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "size": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "is_trigger": false,
+          "bounciness": 0.3,
+          "friction": 0.7
+        }
+      }
+    },
+    {
+      "id": 6,
+      "components": {
+        "MeshRendererAsset": {
+          "material": {
+            "color": [
+              0.65,
+              0.5,
+              0.25,
+              1.0
+            ],
+            "shininess": 32.0,
+            "specular": 0.3
+          },
+          "mesh": {
+            "Cube": {
+              "side": 1.0
+            }
+          }
+        },
+        "Name": "Caja",
+        "Rigidbody": {
+          "mass": 1.0,
+          "use_gravity": true,
+          "is_kinematic": false
+        },
+        "Transform": {
+          "position": [
+            0.0,
+            1.52,
+            -2.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "BoxCollider": {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "size": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "is_trigger": false,
+          "bounciness": 0.3,
+          "friction": 0.7
+        }
+      }
+    },
+    {
+      "id": 7,
+      "components": {
+        "MeshRendererAsset": {
+          "material": {
+            "color": [
+              0.39999998,
+              0.5,
+              0.25,
+              1.0
+            ],
+            "shininess": 32.0,
+            "specular": 0.3
+          },
+          "mesh": {
+            "Cube": {
+              "side": 1.0
+            }
+          }
+        },
+        "Name": "Caja",
+        "Rigidbody": {
+          "mass": 1.0,
+          "use_gravity": true,
+          "is_kinematic": false
+        },
+        "Transform": {
+          "position": [
+            1.05,
+            1.52,
+            -2.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "BoxCollider": {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "size": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "is_trigger": false,
+          "bounciness": 0.3,
+          "friction": 0.7
+        }
+      }
+    },
+    {
+      "id": 8,
+      "components": {
+        "MeshRendererAsset": {
+          "material": {
+            "color": [
+              0.9,
+              0.70000005,
+              0.25,
+              1.0
+            ],
+            "shininess": 32.0,
+            "specular": 0.3
+          },
+          "mesh": {
+            "Cube": {
+              "side": 1.0
+            }
+          }
+        },
+        "Name": "Caja",
+        "Rigidbody": {
+          "mass": 1.0,
+          "use_gravity": true,
+          "is_kinematic": false
+        },
+        "Transform": {
+          "position": [
+            -1.05,
+            2.54,
+            -2.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "BoxCollider": {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "size": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "is_trigger": false,
+          "bounciness": 0.3,
+          "friction": 0.7
+        }
+      }
+    },
+    {
+      "id": 9,
+      "components": {
+        "MeshRendererAsset": {
+          "material": {
+            "color": [
+              0.65,
+              0.70000005,
+              0.25,
+              1.0
+            ],
+            "shininess": 32.0,
+            "specular": 0.3
+          },
+          "mesh": {
+            "Cube": {
+              "side": 1.0
+            }
+          }
+        },
+        "Name": "Caja",
+        "Rigidbody": {
+          "mass": 1.0,
+          "use_gravity": true,
+          "is_kinematic": false
+        },
+        "Transform": {
+          "position": [
+            0.0,
+            2.54,
+            -2.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "BoxCollider": {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "size": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "is_trigger": false,
+          "bounciness": 0.3,
+          "friction": 0.7
+        }
+      }
+    },
+    {
+      "id": 10,
+      "components": {
+        "MeshRendererAsset": {
+          "material": {
+            "color": [
+              0.39999998,
+              0.70000005,
+              0.25,
+              1.0
+            ],
+            "shininess": 32.0,
+            "specular": 0.3
+          },
+          "mesh": {
+            "Cube": {
+              "side": 1.0
+            }
+          }
+        },
+        "Name": "Caja",
+        "Rigidbody": {
+          "mass": 1.0,
+          "use_gravity": true,
+          "is_kinematic": false
+        },
+        "Transform": {
+          "position": [
+            1.05,
+            2.54,
+            -2.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "BoxCollider": {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "size": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "is_trigger": false,
+          "bounciness": 0.3,
+          "friction": 0.7
+        }
+      }
+    },
+    {
+      "id": 11,
+      "components": {
+        "MeshRendererAsset": {
+          "material": {
+            "color": [
+              0.2,
+              0.45,
+              0.95,
+              1.0
+            ],
+            "shininess": 96.0,
+            "specular": 0.9
+          },
+          "mesh": {
+            "Sphere": {
+              "radius": 0.6,
+              "rings": 16,
+              "segments": 32
+            }
+          }
+        },
+        "Name": "Pelota",
+        "Rigidbody": {
+          "mass": 1.0,
+          "use_gravity": true,
+          "is_kinematic": false
+        },
+        "Transform": {
+          "position": [
+            3.0,
+            5.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "SphereCollider": {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "radius": 0.6,
+          "is_trigger": false,
+          "bounciness": 0.8,
+          "friction": 0.7
+        }
+      }
+    },
+    {
+      "id": 12,
+      "components": {
+        "Light": {
+          "color": [
+            1.0,
+            0.97,
+            0.9
+          ],
+          "intensity": 0.7,
+          "kind": "Directional",
+          "range": 10.0
+        },
+        "Name": "Sol",
+        "Transform": {
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            -0.4702282,
+            0.38042262,
+            0.2351141,
+            0.76084524
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "id": 13,
+      "components": {
+        "Light": {
+          "color": [
+            1.0,
+            0.8,
+            0.5
+          ],
+          "intensity": 1.6,
+          "kind": "Point",
+          "range": 14.0
+        },
+        "Name": "Lampara",
+        "Transform": {
+          "position": [
+            0.0,
+            4.0,
+            3.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "id": 14,
+      "components": {
+        "Camera": {
+          "far": 1000.0,
+          "fov_y": 1.0471976,
+          "near": 0.1
+        },
+        "Name": "Camera",
+        "Transform": {
+          "position": [
+            0.0,
+            5.0,
+            11.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[package]
+name = "hju-scene"
+description = "Escenas y prefabs de H J U Engine: recursos por nombre (mallas, materiales, texturas, glTF) y archivos JSON"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+hju-core = { workspace = true }
+hju-render = { workspace = true }
+hju-assets = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }

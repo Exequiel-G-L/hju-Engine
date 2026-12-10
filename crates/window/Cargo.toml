@@ -1,0 +1,11 @@
+[package]
+name = "hju-window"
+description = "Ventana, bucle de eventos y entrada (teclado/mouse) con winit"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+hju-core = { workspace = true }
+winit = { workspace = true }

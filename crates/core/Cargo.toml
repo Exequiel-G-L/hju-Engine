@@ -1,0 +1,13 @@
+[package]
+name = "hju-core"
+description = "Núcleo del motor H J U Engine: tiempo, ECS, componentes, jerarquía, registro de componentes y escenas"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+# `serde` en glam permite guardar vectores y cuaterniones como arreglos ([x, y, z]).
+glam = { workspace = true, features = ["serde"] }
+serde = { workspace = true }
+serde_json = { workspace = true }

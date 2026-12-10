@@ -1,0 +1,68 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/core",
+    "crates/window",
+    "crates/render",
+    "crates/physics",
+    "crates/physics2d",
+    "crates/audio",
+    "crates/assets",
+    "crates/scene",
+    "examples/sprite_demo",
+    "examples/scene3d_demo",
+    "examples/physics2d_demo",
+    "examples/audio_demo",
+    "examples/audio3d_demo",
+    "examples/assets_demo",
+    "examples/hierarchy_demo",
+    "examples/serialization_demo",
+    "examples/scene_demo",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+rust-version = "1.76"
+
+[workspace.dependencies]
+# Crates internos
+hju-core = { path = "crates/core" }
+hju-window = { path = "crates/window" }
+hju-render = { path = "crates/render" }
+hju-physics = { path = "crates/physics" }
+hju-physics2d = { path = "crates/physics2d" }
+hju-audio = { path = "crates/audio" }
+hju-assets = { path = "crates/assets" }
+hju-scene = { path = "crates/scene" }
+
+# Dependencias externas (versiones estables fijadas)
+glam = "0.27"
+wgpu = "0.19"
+winit = { version = "0.29", features = ["rwh_06"] }
+bytemuck = { version = "1.14", features = ["derive"] }
+pollster = "0.3"
+# Física (Fase 3). Se fija la serie 0.36: su API cambió mucho entre versiones.
+rapier3d = "0.36"
+rapier2d = "0.36"
+# Audio (Fase 3). Se fija la serie 0.22: su API cambió de nombres en cada versión reciente.
+rodio = "0.22"
+# Assets (Fase 3). `image` solo con PNG y JPEG para que compile rápido y pese poco.
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+gltf = "1.4"
+# Escenas (Fase 3): formato de texto RON (legible) y JSON.
+serde = { version = "1", features = ["derive"] }
+ron = "0.12"
+serde_json = "1"
+
+# En desarrollo optimizamos las dependencias al máximo para que wgpu no vaya lento en debug.
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.release]
+lto = "thin"
+codegen-units = 1

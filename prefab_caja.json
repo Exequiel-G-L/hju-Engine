@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "entities": [
+    {
+      "id": 0,
+      "components": {
+        "MeshRendererAsset": {
+          "material": {
+            "color": [
+              0.95,
+              0.75,
+              0.2,
+              1.0
+            ],
+            "shininess": 32.0,
+            "specular": 0.4
+          },
+          "mesh": {
+            "Cube": {
+              "side": 1.0
+            }
+          }
+        },
+        "Name": "CajaPrefab",
+        "Rigidbody": {
+          "mass": 1.0,
+          "use_gravity": true,
+          "is_kinematic": false
+        },
+        "Transform": {
+          "position": [
+            0.0,
+            7.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "BoxCollider": {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "size": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "is_trigger": false,
+          "bounciness": 0.3,
+          "friction": 0.7
+        }
+      }
+    },
+    {
+      "id": 1,
+      "parent": 0,
+      "components": {
+        "MeshRendererAsset": {
+          "material": {
+            "color": [
+              0.9,
+              0.2,
+              0.3,
+              1.0
+            ],
+            "shininess": 32.0,
+            "specular": 0.3
+          },
+          "mesh": {
+            "Sphere": {
+              "radius": 0.25,
+              "rings": 8,
+              "segments": 16
+            }
+          }
+        },
+        "Name": "Adorno",
+        "Transform": {
+          "position": [
+            0.0,
+            0.75,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[package]
+name = "hju-audio"
+description = "Audio de H J U Engine: efectos, música en bucle y tonos (envoltorio sobre rodio)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+hju-core = { workspace = true }
+rodio = { workspace = true }
+serde = { workspace = true }

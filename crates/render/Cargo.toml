@@ -1,0 +1,17 @@
+[package]
+name = "hju-render"
+description = "Renderer 2D y 3D con wgpu: sprites, mallas, materiales y luces"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+hju-core = { workspace = true }
+wgpu = { workspace = true }
+bytemuck = { workspace = true }
+
+# Solo para los tests: comprueba que el shader WGSL 3D es válido sin necesitar GPU.
+# Es la misma versión de naga que ya usa wgpu 0.19 por dentro (no añade nada nuevo al juego final).
+[dev-dependencies]
+naga = { version = "0.19", features = ["wgsl-in"] }

@@ -1,0 +1,13 @@
+[package]
+name = "hju-assets"
+description = "Carga de assets de H J U Engine: imágenes PNG/JPG y modelos glTF"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+hju-core = { workspace = true }
+hju-render = { workspace = true }
+image = { workspace = true }
+gltf = { workspace = true }

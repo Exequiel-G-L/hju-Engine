@@ -1,0 +1,14 @@
+[package]
+name = "scene3d_demo"
+description = "Demo de la Fase 3: escena 3D con luces, cámara libre y física"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+hju-core = { workspace = true }
+hju-window = { workspace = true }
+hju-render = { workspace = true }
+hju-physics = { workspace = true }
+pollster = { workspace = true }

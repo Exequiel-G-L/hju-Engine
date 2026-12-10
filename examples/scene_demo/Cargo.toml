@@ -1,0 +1,15 @@
+[package]
+name = "scene_demo"
+description = "Demo de la Fase 3.5: escenas y prefabs en archivos JSON, con física y recarga en caliente"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+hju-core = { workspace = true }
+hju-window = { workspace = true }
+hju-render = { workspace = true }
+hju-physics = { workspace = true }
+hju-scene = { workspace = true }
+pollster = { workspace = true }

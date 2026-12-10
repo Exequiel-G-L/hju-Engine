@@ -1,0 +1,11 @@
+[package]
+name = "serialization_demo"
+description = "Demo de la Fase 3.5: guardar y cargar el mundo como JSON (sin ventana)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+hju-core = { workspace = true }
+hju-physics = { workspace = true }

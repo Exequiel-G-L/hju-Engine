@@ -1,0 +1,13 @@
+[package]
+name = "hierarchy_demo"
+description = "Demo de la Fase 3.5: jerarquía de entidades (sol, planeta y luna)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+hju-core = { workspace = true }
+hju-window = { workspace = true }
+hju-render = { workspace = true }
+pollster = { workspace = true }
