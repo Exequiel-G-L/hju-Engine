@@ -1,6 +1,6 @@
 [package]
 name = "hju-physics"
-description = "Física 3D de H J U Engine (envoltorio sobre rapier3d) integrada con el ECS"
+description = "Física 3D de Hjú Engine (envoltorio sobre rapier3d) integrada con el ECS"
 version.workspace = true
 edition.workspace = true
 license.workspace = true

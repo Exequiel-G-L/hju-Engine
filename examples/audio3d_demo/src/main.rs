@@ -146,7 +146,7 @@ impl App for Demo {
                     None => "sin audio",
                 };
                 ctx.window.set_title(&format!(
-                    "H J U Engine - audio3d_demo | distancia {distancia:.1} | volumen {volumen:.0}% | {estado} | Espacio: parar/seguir"
+                    "Hjú Engine - audio3d_demo | distancia {distancia:.1} | volumen {volumen:.0}% | {estado} | Espacio: parar/seguir"
                 ));
             }
         }
@@ -170,7 +170,7 @@ impl App for Demo {
 
 fn main() {
     let config = WindowConfig {
-        title: "H J U Engine - audio3d_demo".to_string(),
+        title: "Hjú Engine - audio3d_demo".to_string(),
         width: 1280,
         height: 720,
         ..Default::default()

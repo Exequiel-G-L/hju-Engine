@@ -1,4 +1,4 @@
-//! Carga de assets de H J U Engine: imágenes PNG/JPEG y modelos glTF 2.0.
+//! Carga de assets de Hjú Engine: imágenes PNG/JPEG y modelos glTF 2.0.
 //!
 //! - Imágenes: `load_image`, `load_image_bytes` y `load_texture` (la sube a la GPU).
 //! - Modelos: `load_gltf` y `load_gltf_bytes`; después `GltfModel::upload` crea las mallas

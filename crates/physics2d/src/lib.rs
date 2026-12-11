@@ -1,4 +1,4 @@
-//! Física 2D de H J U Engine: envoltorio sobre rapier2d integrado con el ECS, con la forma de Unity.
+//! Física 2D de Hjú Engine: envoltorio sobre rapier2d integrado con el ECS, con la forma de Unity.
 //!
 //! Uso básico:
 //! 1. Dale a una entidad un `Transform2D` y un `BoxCollider2D` o `CircleCollider2D`.

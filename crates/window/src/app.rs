@@ -27,7 +27,7 @@ pub struct WindowConfig {
 impl Default for WindowConfig {
     fn default() -> Self {
         Self {
-            title: "H J U Engine".to_string(),
+            title: "Hjú Engine".to_string(),
             width: 1280,
             height: 720,
             resizable: true,

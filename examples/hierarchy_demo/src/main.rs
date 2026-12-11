@@ -87,7 +87,7 @@ impl App for Demo {
         self.fps_cuadros += 1;
         if self.fps_tiempo >= 1.0 {
             ctx.window.set_title(&format!(
-                "H J U Engine - hierarchy_demo | {} FPS | {} objetos | Espacio: planeta, X: destruir luna",
+                "Hjú Engine - hierarchy_demo | {} FPS | {} objetos | Espacio: planeta, X: destruir luna",
                 self.fps_cuadros,
                 self.mundo.entity_count()
             ));
@@ -167,7 +167,7 @@ fn crear_escena(mundo: &mut World, renderer: &mut Renderer) {
 
 fn main() {
     let config = WindowConfig {
-        title: "H J U Engine - hierarchy_demo".to_string(),
+        title: "Hjú Engine - hierarchy_demo".to_string(),
         width: 1280,
         height: 720,
         ..Default::default()

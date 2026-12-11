@@ -1,4 +1,4 @@
-//! Escenas y prefabs de H J U Engine.
+//! Escenas y prefabs de Hjú Engine.
 //!
 //! Piezas:
 //! - `MeshRendererAsset` / `SpriteAsset` (en `refs`): componentes guardables que describen

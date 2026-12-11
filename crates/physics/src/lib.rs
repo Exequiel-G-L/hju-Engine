@@ -1,4 +1,4 @@
-//! Física 3D de H J U Engine: envoltorio sobre rapier3d integrado con el ECS, con la forma de Unity.
+//! Física 3D de Hjú Engine: envoltorio sobre rapier3d integrado con el ECS, con la forma de Unity.
 //!
 //! Uso básico:
 //! 1. Dale a una entidad un `Transform` y un `BoxCollider` o `SphereCollider`.

@@ -123,7 +123,7 @@ impl App for Demo {
         self.fps_cuadros += 1;
         if self.fps_tiempo >= 1.0 {
             ctx.window.set_title(&format!(
-                "H J U Engine - assets_demo | {} FPS | {}",
+                "Hjú Engine - assets_demo | {} FPS | {}",
                 self.fps_cuadros, self.descripcion
             ));
             self.fps_tiempo = 0.0;
@@ -158,7 +158,7 @@ fn main() {
     let ruta_imagen = argumentos.next();
 
     let config = WindowConfig {
-        title: "H J U Engine - assets_demo".to_string(),
+        title: "Hjú Engine - assets_demo".to_string(),
         width: 1280,
         height: 720,
         ..Default::default()

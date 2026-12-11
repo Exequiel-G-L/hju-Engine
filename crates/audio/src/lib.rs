@@ -1,4 +1,4 @@
-//! Audio de H J U Engine: efectos de sonido, música en bucle y tonos generados (envoltorio sobre rodio).
+//! Audio de Hjú Engine: efectos de sonido, música en bucle y tonos generados (envoltorio sobre rodio).
 //!
 //! Uso básico:
 //! ```no_run

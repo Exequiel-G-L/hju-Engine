@@ -220,7 +220,7 @@ impl App for Demo {
         self.fps_cuadros += 1;
         if self.fps_tiempo >= 1.0 {
             ctx.window.set_title(&format!(
-                "H J U Engine - scene_demo | {} FPS | {} cuerpos | P prefab, R recarga",
+                "Hjú Engine - scene_demo | {} FPS | {} cuerpos | P prefab, R recarga",
                 self.fps_cuadros,
                 self.fisica.body_count()
             ));
@@ -372,7 +372,7 @@ fn main() {
         .unwrap_or_else(|| PathBuf::from("escena_demo.json"));
 
     let config = WindowConfig {
-        title: "H J U Engine - scene_demo".to_string(),
+        title: "Hjú Engine - scene_demo".to_string(),
         width: 1280,
         height: 720,
         ..Default::default()

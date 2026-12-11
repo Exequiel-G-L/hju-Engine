@@ -1,6 +1,6 @@
 [package]
 name = "hju-scene"
-description = "Escenas y prefabs de H J U Engine: recursos por nombre (mallas, materiales, texturas, glTF) y archivos JSON"
+description = "Escenas y prefabs de Hjú Engine: recursos por nombre (mallas, materiales, texturas, glTF) y archivos JSON"
 version.workspace = true
 edition.workspace = true
 license.workspace = true

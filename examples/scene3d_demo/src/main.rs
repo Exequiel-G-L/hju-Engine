@@ -199,7 +199,7 @@ impl App for Demo {
         self.fps_cuadros += 1;
         if self.fps_tiempo >= 1.0 {
             ctx.window.set_title(&format!(
-                "H J U Engine - scene3d_demo | {} FPS | {} cuerpos | {} en la zona verde",
+                "Hjú Engine - scene3d_demo | {} FPS | {} cuerpos | {} en la zona verde",
                 self.fps_cuadros,
                 self.fisica.body_count(),
                 self.en_zona
@@ -405,7 +405,7 @@ fn crear_textura_tablero(renderer: &mut Renderer) -> TextureId {
 
 fn main() {
     let config = WindowConfig {
-        title: "H J U Engine - scene3d_demo".to_string(),
+        title: "Hjú Engine - scene3d_demo".to_string(),
         width: 1280,
         height: 720,
         ..Default::default()

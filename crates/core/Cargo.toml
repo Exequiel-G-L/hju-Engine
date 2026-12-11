@@ -1,6 +1,6 @@
 [package]
 name = "hju-core"
-description = "Núcleo del motor H J U Engine: tiempo, ECS, componentes, jerarquía, registro de componentes y escenas"
+description = "Núcleo del motor Hjú Engine: tiempo, ECS, componentes, jerarquía, registro de componentes y escenas"
 version.workspace = true
 edition.workspace = true
 license.workspace = true

@@ -1,6 +1,6 @@
 [package]
 name = "hju-audio"
-description = "Audio de H J U Engine: efectos, música en bucle y tonos (envoltorio sobre rodio)"
+description = "Audio de Hjú Engine: efectos, música en bucle y tonos (envoltorio sobre rodio)"
 version.workspace = true
 edition.workspace = true
 license.workspace = true

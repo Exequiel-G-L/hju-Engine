@@ -142,7 +142,7 @@ impl App for Demo {
         self.fps_cuadros += 1;
         if self.fps_tiempo >= 1.0 {
             ctx.window
-                .set_title(&format!("H J U Engine - sprite_demo | {} FPS", self.fps_cuadros));
+                .set_title(&format!("Hjú Engine - sprite_demo | {} FPS", self.fps_cuadros));
             self.fps_tiempo = 0.0;
             self.fps_cuadros = 0;
         }
@@ -256,7 +256,7 @@ fn crear_textura_bola(renderer: &mut Renderer) -> TextureId {
 
 fn main() {
     let config = WindowConfig {
-        title: "H J U Engine - sprite_demo".to_string(),
+        title: "Hjú Engine - sprite_demo".to_string(),
         width: 1280,
         height: 720,
         ..Default::default()

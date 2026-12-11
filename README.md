@@ -1,4 +1,4 @@
-# H J U Engine
+# Hjú Engine
 
 Motor de videojuegos en Rust, concebido como una alternativa ligera a Unity.
 

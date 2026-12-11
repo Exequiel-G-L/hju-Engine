@@ -1,4 +1,4 @@
-//! Núcleo del motor H J U Engine: bucle de tiempo (fijo y variable), ECS, componentes base, jerarquía,
+//! Núcleo del motor Hjú Engine: bucle de tiempo (fijo y variable), ECS, componentes base, jerarquía,
 //! registro de componentes y escenas (guardar y cargar el mundo).
 
 pub mod components;
